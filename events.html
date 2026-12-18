@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events - KNUST Systems Society</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">KNUST Systems Society</a>
+      <nav class="main-nav">
+        <button class="nav-switch" id="nav-switch" aria-label="Toggle menu">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link active">Events</a></li>
+        </ul>
+      </nav>
+      <button class="theme-switch" id="theme-switch" aria-label="Toggle theme">🌙</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero hero-left">
+  <div class="container">
+    <h1 class="hero-title">Upcoming Events</h1>
+    <p class="hero-subtitle">Join us for weekly meetups, study sessions, and project showcases.</p>
+  </div>
+</section>
+
+<section class="featured">
+  <div class="container">
+    <h2 class="section-title">Schedule</h2>
+    <div class="events-list">
+      <article class="event-item">
+        <div class="event-date">Thu<br>10 Apr</div>
+        <div>
+          <div class="event-title">Weekly Meetup</div>
+          <div class="event-location">College of Engineering Complex · 6:00 PM</div>
+        </div>
+        <div class="event-open">Open</div>
+      </article>
+      <article class="event-item">
+        <div class="event-date">Thu<br>17 Apr</div>
+        <div>
+          <div class="event-title">Study Session</div>
+          <div class="event-location">KNUST Library · 5:30 PM</div>
+        </div>
+        <div class="event-open">Open</div>
+      </article>
+      <article class="event-item">
+        <div class="event-date">Thu<br>24 Apr</div>
+        <div>
+          <div class="event-title">Project Showcase</div>
+          <div class="event-location">Great Hall · 6:00 PM</div>
+        </div>
+        <div class="event-open">Open</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="featured featured-top">
+  <div class="container">
+    <h2 class="section-title">Join the Society</h2>
+    <form class="join-form" id="join-form" novalidate>
+      <div class="form-group">
+        <label for="name" class="form-label">Full name</label>
+        <input type="text" id="name" name="name" class="form-input" placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label for="email" class="form-label">Email address</label>
+        <input type="email" id="email" name="email" class="form-input" placeholder="your.email@knust.edu.gh">
+      </div>
+      <div class="form-group">
+        <label for="message" class="form-label">Message</label>
+        <textarea id="message" name="message" class="form-textarea" placeholder="Your message"></textarea>
+      </div>
+      <button type="submit" class="form-btn">Send message</button>
+      <div id="status-message" class="status-message" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-text">&copy; <span id="year"></span> KNUST Systems Society. Student-run.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
